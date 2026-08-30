@@ -1,0 +1,1 @@
+jQuery(document).ready(function(n){n(".cd-main-nav").on("click",function(i){n(i.target).is(".cd-main-nav")&&n(this).children("ul").toggleClass("is-visible")}),n(".cd-main-nav li").on("click",function(){n(this).parent("ul").removeClass("is-visible")})});
